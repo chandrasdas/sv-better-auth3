@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1768107755527,
+      "tag": "0000_stormy_inertia",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1768109665892,
+      "tag": "0001_lying_odin",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1768110327850,
+      "tag": "0002_far_wildside",
+      "breakpoints": true
+    }
+  ]
+}
